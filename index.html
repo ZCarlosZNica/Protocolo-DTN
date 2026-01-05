@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DTN - Protocolo de Red Espacial</title>
+    <style>
+        /* Fondo estrellado */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: radial-gradient(ellipse at bottom, #0b0c1a 0%, #000010 100%);
+            overflow-x: hidden;
+            color: #ffffff;
+        }
+
+        /* Estrellas animadas */
+        .stars {
+            position: fixed;
+            width: 100%;
+            height: 100%;
+            background: transparent;
+            z-index: -1;
+        }
+
+        .stars:after {
+            content: '';
+            position: absolute;
+            width: 2px;
+            height: 2px;
+            background: white;
+            box-shadow: 
+                50px 100px white,
+                150px 200px white,
+                250px 50px white,
+                350px 300px white,
+                450px 150px white,
+                550px 400px white,
+                650px 200px white,
+                750px 350px white,
+                850px 100px white;
+            animation: twinkle 2s infinite alternate;
+        }
+
+        @keyframes twinkle {
+            0% { opacity: 0.3; }
+            100% { opacity: 1; }
+        }
+
+        /* Contenedor principal */
+        .container {
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        h1 {
+            font-size: 3em;
+            color: #00ffcc;
+            text-shadow: 0 0 20px #00ffcc, 0 0 40px #00ffcc;
+            margin-bottom: 20px;
+        }
+
+        h2 {
+            color: #ffcc00;
+            margin-bottom: 10px;
+        }
+
+        .card {
+            background: rgba(25, 25, 50, 0.8);
+            border-radius: 15px;
+            padding: 20px;
+            margin: 20px auto;
+            max-width: 700px;
+            box-shadow: 0 0 20px #00ffcc55;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 0 40px #00ffccaa;
+        }
+
+        p {
+            line-height: 1.6;
+        }
+
+        a {
+            color: #00ffcc;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            margin-top: 50px;
+            font-size: 0.9em;
+            color: #888;
+        }
+    </style>
+</head>
+<body>
+    <div class="stars"></div>
+
+    <div class="container">
+        <h1>DTN - Delay/Disruption Tolerant Networking</h1>
+
+        <div class="card">
+            <h2>¿Qué es?</h2>
+            <p>DTN es un protocolo de red diseñado para comunicaciones en entornos con retrasos largos y desconexiones frecuentes, como misiones espaciales a Marte, asteroides o sondas lejanas. Funciona almacenando y reenviando datos cuando la conexión está disponible, evitando la pérdida de información crítica.</p>
+        </div>
+
+        <div class="card">
+            <h2>Aplicaciones</h2>
+            <p>Es usado por la NASA y otras agencias espaciales para mantener la comunicación con satélites, sondas y misiones de exploración profunda en el espacio.</p>
+        </div>
+
+        <div class="card">
+            <h2>Referencia</h2>
+            <p>Más información en <a href="https://www.nasa.gov/mission_pages/tdm/dtn" target="_blank">NASA DTN</a></p>
+        </div>
+
+        <footer>
+            © 2026 - Presentación DTN Espacial
+        </footer>
+    </div>
+</body>
+</html>
